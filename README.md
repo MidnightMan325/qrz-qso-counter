@@ -1,6 +1,6 @@
 # QRZ QSO Counter
 
-[![Build](https://github.com/MidnightMan325/qrz-qso-counter/actions/workflows/build.yml/badge.svg)](https://github.com/MidnightMan325/qrz-qso-counter/actions/workflows/build.yml)
+# **This program is complete vibe-coded slop, but it does what it says on the label.**
 
 A small Linux desktop window that shows the live total of contacts in a
 [QRZ.com](https://www.qrz.com) logbook. It's like a YouTube subscriber counter
