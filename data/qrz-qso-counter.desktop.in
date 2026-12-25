@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=QRZ QSO Counter
+GenericName=QRZ Logbook Counter
+Comment=Live total of contacts in a QRZ.com logbook
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/qrz-qso-counter
+Icon=qrz-qso-counter
+Terminal=false
+Categories=HamRadio;Network;
+Keywords=QRZ;QSO;logbook;ham;amateur radio;
+StartupWMClass=qrz-qso-counter
